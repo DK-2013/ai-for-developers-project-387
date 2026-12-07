@@ -18,14 +18,14 @@
     "typecheck": "pnpm -r typecheck"
   },
   "devDependencies": {
-    "@commitlint/cli": "21.2.4",
-    "@commitlint/config-conventional": "21.2.4",
-    "agnix": "0.61.0",
-    "dependency-cruiser": "18.7.2",
-    "knip": "6.45.1",
-    "oxfmt": "0.78.0",
-    "oxlint": "1.93.0",
-    "syncpack": "15.3.3",
+    "@commitlint/cli": "21.3.0",
+    "@commitlint/config-conventional": "21.3.0",
+    "agnix": "0.62.0",
+    "dependency-cruiser": "18.9.0",
+    "knip": "6.49.0",
+    "oxfmt": "0.80.0",
+    "oxlint": "1.95.0",
+    "syncpack": "15.3.5",
     "typescript": "7.0.2"
   },
   "engines": {
