@@ -26,7 +26,7 @@ jobs:
           fetch-depth: 0
 
       - name: Install toolchain
-        uses: jdx/mise-action@236a21c3b91f5db6d4e174b348674a0f0caac06d # v5.2.9
+        uses: jdx/mise-action@3277a0f272901982804abc53abd93520db809be4 # v5.4.0
         with:
           install: true
           cache: true
@@ -41,14 +41,14 @@ jobs:
       # branch checks the whole project and catches unused allowances.
       - name: Check architecture on a pull request
         if: github.event_name == 'pull_request'
-        uses: mokevnin/easement@bd43cde8f51af3b6267225f0d8cdf2d758139b5f # v0.11.1
+        uses: mokevnin/easement@2391d0e5b27e448e1e3eb5de06d13ba659cc4105 # v0.11.2
         with:
           version: 0.11.1
           diff: origin/${{ github.base_ref }}
 
       - name: Check architecture on the default branch
         if: github.event_name != 'pull_request'
-        uses: mokevnin/easement@bd43cde8f51af3b6267225f0d8cdf2d758139b5f # v0.11.1
+        uses: mokevnin/easement@2391d0e5b27e448e1e3eb5de06d13ba659cc4105 # v0.11.2
         with:
           version: 0.11.1
 
@@ -89,7 +89,7 @@ jobs:
           fetch-depth: 0
 
       - name: Install toolchain
-        uses: jdx/mise-action@236a21c3b91f5db6d4e174b348674a0f0caac06d # v5.2.9
+        uses: jdx/mise-action@3277a0f272901982804abc53abd93520db809be4 # v5.4.0
         with:
           install: true
           cache: true
